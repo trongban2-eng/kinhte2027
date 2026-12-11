@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Triển vọng đầu tư 2027 — JPMorgan · Morgan Stanley · Goldman Sachs · DWS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Serif:opsz,wght@6..72,700;6..72,900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f6f8; --surface:#ffffff; --surface2:#eef1f4; --ink:#101828; --muted:#5b6b82; --line:#dbe1e8;
+  --navy:#0f2040; --navy2:#162f5e; --gold:#b7791f; --gold-bg:#fdf3d7; --teal:#0e6b6b; --red:#b42318;
+  --jpm:#0b2a5b; --ms:#0e6b6b; --gs:#7a5a00; --dws:#8c1d2f;
+  --radius:16px;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0c1118; --surface:#141c28; --surface2:#1b2636; --ink:#e8edf3; --muted:#9aa8bc; --line:#263449; --gold-bg:#2b2410; --navy:#0a1830; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Be Vietnam Pro",system-ui,sans-serif;font-size:15.5px;line-height:1.65;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:var(--navy2)} @media(prefers-color-scheme:dark){a{color:#8db4ff}}
+button,[role="button"],summary{min-height:40px}
+.wrap{max-width:1060px;margin:0 auto;padding:0 18px 56px}
+
+/* HERO */
+.hero{background:var(--navy);color:#fff;margin:0 -18px;padding:34px 22px 28px;position:relative;overflow:hidden}
+.hero::after{content:"2027";position:absolute;right:-6px;top:-28px;font-family:"Noto Serif",serif;font-weight:900;font-size:170px;line-height:1;color:rgba(255,255,255,.06);pointer-events:none}
+.hero .kicker{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#f0c75e;font-weight:700}
+.hero h1{font-family:"Noto Serif",serif;font-weight:900;font-size:clamp(30px,6vw,52px);line-height:1.05;margin:10px 0 12px;max-width:640px}
+.hero p{color:#cbd6ea;max-width:640px;margin:0;font-size:15px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;position:relative;z-index:1}
+.hero-meta span{border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 12px;font-size:12.5px;color:#e6ecf7}
+.alert{margin:16px 0 0;background:var(--gold-bg);border:1px solid #e6c86a;border-radius:12px;padding:13px 15px;font-size:13.5px}
+.alert b{color:#7a5200} @media(prefers-color-scheme:dark){.alert b{color:#f0c75e}}
+
+/* NAV */
+nav.toc{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);display:flex;gap:6px;flex-wrap:wrap;padding:10px 0}
+nav.toc::-webkit-scrollbar{display:none}
+nav.toc a{flex:0 0 auto;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:13px;font-weight:600;display:inline-flex;align-items:center;min-height:36px}
+
+h2{font-family:"Noto Serif",serif;font-size:clamp(22px,4vw,30px);line-height:1.15;margin:38px 0 6px}
+h2+.sub{color:var(--muted);margin:0 0 16px;font-size:14px}
+h3{font-size:16px;margin:0 0 6px}
+
+/* KPI */
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:18px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px}
+.kpi .n{font-family:"Noto Serif",serif;font-size:26px;font-weight:900;line-height:1}
+.kpi .l{font-size:12px;color:var(--muted);margin-top:6px;line-height:1.4}
+@media(max-width:640px){.kpis{grid-template-columns:1fr 1fr}}
+
+/* verdict */
+.verdict{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin-top:14px}
+.verdict ul{margin:8px 0 0;padding-left:18px}
+.verdict li{margin:6px 0}
+
+/* table -> cards on mobile */
+.tblwrap{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--surface)}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{padding:11px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+td:first-child{font-weight:700;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+@media(max-width:760px){
+  table,thead,tbody,tr,td{display:block;width:100%}
+  thead{display:none}
+  tr{border-bottom:8px solid var(--bg);padding:10px 4px}
+  td{border:none;padding:5px 12px}
+  td:first-child{font-size:15px;color:var(--gold);white-space:normal}
+  td::before{content:attr(data-l);display:block;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:700}
+  td:first-child::before{display:none}
+}
+
+/* chart */
+.chart{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin-top:14px}
+.chart figcaption{font-size:12.5px;color:var(--muted);margin-top:8px}
+
+/* house tabs */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.tabs button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:9px 15px;font:inherit;font-weight:700;font-size:13.5px;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:none}
+.panel.on{display:block}
+.panel .tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:999px;color:#fff;margin-bottom:10px}
+.panel h3{font-family:"Noto Serif",serif;font-size:22px}
+.panel .cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:12px}
+@media(max-width:640px){.panel .cols{grid-template-columns:1fr}}
+.panel .box{background:var(--surface2);border-radius:12px;padding:13px 14px}
+.panel .box h4{margin:0 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.panel ul{margin:0;padding-left:17px}.panel li{margin:5px 0;font-size:14px}
+.quote{border-left:3px solid var(--gold);padding:4px 0 4px 14px;font-family:"Noto Serif",serif;font-size:17px;font-style:italic;margin:16px 0 0}
+
+/* DWS grid */
+.themes{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:640px){.themes{grid-template-columns:1fr}}
+.theme{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:15px}
+.theme .num{font-family:"Noto Serif",serif;font-weight:900;font-size:22px;color:var(--dws)}
+.theme p{margin:4px 0 0;font-size:13.5px;color:var(--muted)}
+.theme h3{font-size:14.5px}
+
+/* ranking */
+.rank{display:flex;flex-direction:column;gap:10px}
+.rrow{display:flex;gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px;align-items:flex-start}
+.rnum{flex:0 0 42px;width:42px;height:42px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:"Noto Serif",serif;font-weight:900;font-size:19px}
+.rrow p{margin:3px 0 0;font-size:13.5px;color:var(--muted)}
+.badge{display:inline-block;background:var(--gold-bg);border:1px solid #e6c86a;color:#7a5200;font-size:11.5px;font-weight:700;border-radius:999px;padding:2px 9px;margin-left:6px;vertical-align:2px}
+@media(prefers-color-scheme:dark){.badge{color:#f0c75e}}
+
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:700px){.two{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:17px}
+.card ul{margin:6px 0 0;padding-left:17px}.card li{margin:5px 0;font-size:14px}
+.risk{border-color:#f0b8b2;background:color-mix(in srgb,var(--surface) 88%,#fdecea)}
+.callout{background:var(--navy);color:#e6ecf7;border-radius:var(--radius);padding:20px;margin-top:14px}
+.callout h3{color:#fff;font-family:"Noto Serif",serif;font-size:19px}
+.callout p{font-size:14px}
+.sources{font-size:13px;color:var(--muted)}
+.sources li{margin:7px 0;word-break:break-word}
+footer{margin-top:36px;border-top:1px solid var(--line);padding-top:14px;font-size:12.5px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div class="kicker">Tổng hợp outlook Phố Wall · Tháng 12/2026</div>
+  <h1>Triển vọng đầu tư 2027</h1>
+  <p>Bốn hãng tài chính và quản lý tài sản lớn cùng nhìn về 2027: không suy thoái, AI đổi người thắng, lãi suất cao lâu hơn — và tiền mặt không còn là vua, nhưng là thanh xà mọi khoản rủi ro phải vượt qua.</p>
+  <div class="hero-meta"><span>JPMorgan Asset Management</span><span>Morgan Stanley</span><span>Goldman Sachs</span><span>DWS — 10 chủ đề</span><span>Tổng hợp 10/12/2026</span></div>
+</header>
+
+<div class="alert"><b>Lưu ý về “QWS”:</b> không tìm thấy tổ chức đầu tư nào tên QWS. DWS (thuộc Deutsche Bank) có đúng tài liệu <i>“10 Investment Themes for 2027”</i> — trùng gần như nguyên văn yêu cầu — nên báo cáo này dùng DWS, với giả định đây là lỗi gõ nhầm một chữ cái. Cần xác nhận lại nếu bạn muốn một nguồn khác.</div>
+
+<nav class="toc" aria-label="Mục lục">
+  <a href="#ket-luan">Kết luận</a><a href="#so-sanh">So sánh 4 nhà</a><a href="#tung-nha">Từng nhà</a><a href="#dws">10 chủ đề DWS</a><a href="#phan-tich">Phân tích chéo</a><a href="#linh-vuc">Lĩnh vực tiềm năng</a><a href="#viet-nam">Việt Nam 2027</a><a href="#ham-y">Hàm ý thực hành</a><a href="#nguon">Nguồn</a>
+</nav>
+
+<section id="ket-luan">
+  <div class="kpis">
+    <div class="kpi"><div class="n">2,8–3,3%</div><div class="l">Tăng trưởng toàn cầu 2027 theo các nhà — không nhà nào dự báo suy thoái</div></div>
+    <div class="kpi"><div class="n">8.700</div><div class="l">Mục tiêu S&amp;P 500 cuối 2027 — cả Morgan Stanley và Goldman Sachs cùng chốt số này</div></div>
+    <div class="kpi"><div class="n">+2 lần</div><div class="l">Fed còn tăng lãi suất: 12/2026 + 3/2027 theo MS &amp; GS. Không nhà nào thấy cắt trước cuối 2027</div></div>
+    <div class="kpi"><div class="n">~50%</div><div class="l">Tỷ trọng AI trong chỉ số Mỹ/EM — rủi ro tập trung được cả 4 nhà nêu tên</div></div>
+  </div>
+
+  <div class="verdict">
+    <h3 style="font-family:'Noto Serif',serif;font-size:19px">Kết luận nhanh — đọc trong 60 giây</h3>
+    <ul>
+      <li><b>Kịch bản chung:</b> tăng trưởng toàn cầu ~2,8–3,3%, lạm phát hạ nhiệt nhưng dai hơn chu kỳ trước, lãi suất neo cao. Khác biệt nằm ở khẩu vị rủi ro: Morgan Stanley ôm rủi ro tối đa, Goldman Sachs thận trọng nhất, JPMorgan ở giữa.</li>
+      <li><b>AI đổi vai:</b> 2027 là năm AI chuyển từ <i>xây hạ tầng</i> sang <i>ứng dụng và kiếm tiền thật</i>. Người hưởng lợi mở rộng ra ngoài chip/mega-cap: điện năng, lưới điện, làm mát, an ninh mạng, phần mềm — và doanh nghiệp ngoài ngành công nghệ dùng AI tạo lợi nhuận.</li>
+      <li><b>Nhật Bản là điểm đồng thuận hiếm hoi</b> (MS: tỷ suất sinh lời/rủi ro tốt nhất; GS: overweight; JPM: tích cực). Châu Âu chia phe: JPMorgan + DWS nâng tầm, Goldman thận trọng.</li>
+      <li><b>Trái phiếu lấy lại vai trò phòng hộ.</b> Rủi ro số một của cả 4 nhà giống nhau: chu kỳ đầu tư AI đứt đột ngột, rồi đến sốc giá năng lượng và thị trường trái phiếu “phạt” chính phủ vay quá tay.</li>
+      <li><b>Việt Nam:</b> cả 4 nhà chính không nêu tên — chỉ DWS nhắc Đông Nam Á trong nhóm EM chọn lọc. Quét thêm toàn bộ danh sách 17 bản outlook mày gửi: chỉ <b>Invesco và ING</b> nêu tên Việt Nam trực tiếp (xem mục <a href="#viet-nam">Việt Nam 2027</a>). Phần bổ sung riêng: mục tiêu GDP ≥10%, nâng hạng FTSE với 3 đợt vốn thụ động trong 2027, nhưng định giá chứng khoán ở đáy lịch sử vì khối ngoại bán ròng kỷ lục.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="so-sanh">
+  <h2>So sánh nhanh 4 nhà</h2>
+  <p class="sub">Cùng một vĩ mô, ba khẩu vị rủi ro khác nhau — bảng này là xương sống của toàn bộ báo cáo.</p>
+  <div class="tblwrap">
+  <table>
+    <thead><tr><th>Hạng mục</th><th>JPMorgan AM</th><th>Morgan Stanley</th><th>Goldman Sachs</th><th>DWS</th></tr></thead>
+    <tbody>
+      <tr><td>Tài liệu</td><td data-l="JPMorgan AM">“Finding Balance in a Moderating Economic Environment” (06/11/2026)</td><td data-l="Morgan Stanley">“Embrace Risk, but Favor Quality” (18/11/2026)</td><td data-l="Goldman Sachs">GSAM “Up and Over” (02/12/2026) + Research “Growing Pains”</td><td data-l="DWS">CIO Special “10 Investment Themes for 2027” (11/2026)</td></tr>
+      <tr><td>Tăng trưởng 2027</td><td data-l="JPMorgan AM">“Năm điều hòa”, chậm lại, kinh tế chữ K</td><td data-l="Morgan Stanley">Toàn cầu ~3,3%; Mỹ 2,5–2,75%</td><td data-l="Goldman Sachs">Toàn cầu 2,8%; Mỹ 2,4%; eurozone 0,9%</td><td data-l="DWS">EM là động cơ (61% GDP PPP); thế giới đa cực</td></tr>
+      <tr><td>Fed</td><td data-l="JPMorgan AM">Có thể tăng 1 lần nữa (12/2026) rồi dừng</td><td data-l="Morgan Stanley">Tăng 12/2026 + 3/2027, giữ hết 2027; cắt từ 2028</td><td data-l="Goldman Sachs">Tăng 12/2026 + 3/2027, cắt từ 12/2027</td><td data-l="DWS">“Chấm dứt tiền rẻ”, chi phí vốn cao cấu trúc</td></tr>
+      <tr><td>USD</td><td data-l="JPMorgan AM">Không nêu rõ</td><td data-l="Morgan Stanley">Mạnh hơn — ngược đồng thuận</td><td data-l="Goldman Sachs">Yếu đi ~3%</td><td data-l="DWS">Không nêu rõ</td></tr>
+      <tr><td>Cổ phiếu</td><td data-l="JPMorgan AM">Tái cân bằng, mở rộng độ rộng, bớt mega-cap Mỹ</td><td data-l="Morgan Stanley">Overweight tối đa toàn cầu; S&amp;P 500 → 8.700</td><td data-l="Goldman Sachs">Tích cực có chọn lọc; S&amp;P 500 → 8.700 (+18% tổng lợi nhuận)</td><td data-l="DWS">Châu Âu + EM chọn lọc; đa dạng hóa ngoài AI Mỹ</td></tr>
+      <tr><td>Khu vực ưa thích</td><td data-l="JPMorgan AM">Châu Âu nâng tầm; Nhật tích cực nhưng dè yên; Mỹ đa dạng</td><td data-l="Morgan Stanley">Mỹ, Nhật (tốt nhất), châu Âu</td><td data-l="Goldman Sachs">Mỹ + Nhật overweight; châu Âu thận trọng</td><td data-l="DWS">Châu Âu, EM (Ấn Độ, Đông Nam Á, chuỗi AI châu Á)</td></tr>
+      <tr><td>Trái phiếu</td><td data-l="JPMorgan AM">Lợi suất hấp dẫn, phòng hộ tốt; chọn lọc tín dụng</td><td data-l="Morgan Stanley">Trung lập UST; thích gilts (Anh) + bunds (Đức)</td><td data-l="Goldman Sachs">Tăng tỷ trọng; ưu tiên ngắn hạn chất lượng cao</td><td data-l="DWS">Lợi suất cao dài hạn = kỷ luật vốn, chất lượng lên ngôi</td></tr>
+      <tr><td>Rủi ro số 1</td><td data-l="JPMorgan AM">Tập trung AI (~50% chỉ số), capex bị cắt kỳ vọng</td><td data-l="Morgan Stanley">Chu kỳ đầu tư AI kết thúc đột ngột</td><td data-l="Goldman Sachs">AI thất vọng / đỉnh capex đến sớm</td><td data-l="DWS">Đánh giá thấp quy mô chuyển đổi AI; tập trung chip</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <figure class="chart" style="margin:14px 0 0">
+    <h3>Dự báo tăng trưởng 2027 — Mỹ và toàn cầu (%)</h3>
+    <svg viewBox="0 0 640 190" width="100%" role="img" aria-label="Biểu đồ cột dự báo tăng trưởng: Morgan Stanley toàn cầu 3,3%, Mỹ 2,6%; Goldman Sachs toàn cầu 2,8%, Mỹ 2,4%">
+      <g font-family="Be Vietnam Pro,sans-serif" font-size="12">
+        <line x1="150" y1="10" x2="150" y2="150" stroke="var(--line)"/><line x1="150" y1="150" x2="620" y2="150" stroke="var(--line)"/>
+        <text x="140" y="42" text-anchor="end" fill="var(--ink)">MS — Toàn cầu</text>
+        <rect x="150" y="26" width="396" height="20" rx="4" fill="#0e6b6b"/><text x="554" y="41" fill="var(--ink)" font-weight="700">3,3%</text>
+        <text x="140" y="82" text-anchor="end" fill="var(--ink)">MS — Mỹ</text>
+        <rect x="150" y="66" width="315" height="20" rx="4" fill="#0e6b6b" opacity=".65"/><text x="473" y="81" fill="var(--ink)" font-weight="700">~2,6%</text>
+        <text x="140" y="122" text-anchor="end" fill="var(--ink)">GS — Toàn cầu</text>
+        <rect x="150" y="106" width="336" height="20" rx="4" fill="#b7791f"/><text x="494" y="121" fill="var(--ink)" font-weight="700">2,8%</text>
+        <text x="140" y="162" text-anchor="end" fill="var(--ink)">GS — Mỹ</text>
+        <rect x="150" y="146" width="288" height="20" rx="4" fill="#b7791f" opacity=".65"/><text x="446" y="161" fill="var(--ink)" font-weight="700">2,4%</text>
+      </g>
+    </svg>
+    <figcaption>Mỹ của Morgan Stanley lấy trung điểm khoảng 2,5–2,75%. JPMorgan không công bố một con số toàn cầu duy nhất trong bản trích xuất (“năm điều hòa”); DWS nhấn mạnh EM tăng 3,8% so với 1,7% ở nước phát triển. Nguồn: outlook từng nhà, 11–12/2026.</figcaption>
+  </figure>
+</section>
+
+<section id="tung-nha">
+  <h2>Từng nhà nói gì</h2>
+  <p class="sub">Bấm để xem chi tiết từng outlook — vĩ mô, định hướng phân bổ và rủi ro chính.</p>
+  <div class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" data-p="p-jpm">JPMorgan AM</button>
+    <button role="tab" aria-selected="false" data-p="p-ms">Morgan Stanley</button>
+    <button role="tab" aria-selected="false" data-p="p-gs">Goldman Sachs</button>
+  </div>
+
+  <article class="panel on" id="p-jpm">
+    <span class="tag" style="background:var(--jpm)">06/11/2026 · “Tìm cân bằng”</span>
+    <h3>JPMorgan Asset Management — tái cân bằng là thông điệp số một</h3>
+    <p>2027 là “năm điều hòa” sau 2026 “bùng nổ và u ám”. Tăng trưởng chậm lại vì kích thích tài khóa giảm; capex AI vẫn tăng nhưng chậm dần (5 hyperscaler chi &gt;1.000 tỷ USD mỗi năm 2027–2028); việc làm yếu kiểu “không tuyển, không sa thải”; kinh tế phân hóa chữ K. Lạm phát giảm dần nếu chiến tranh Iran hạ nhiệt và thuế quan đi ngang. Fed có thể chỉ tăng thêm một lần vào 12/2026 rồi dừng — ôn hòa hơn định giá thị trường.</p>
+    <div class="cols">
+      <div class="box"><h4>Định hướng</h4><ul>
+        <li>Nhà đầu tư đang thừa cổ phiếu Mỹ / mega-cap sau 4 năm tăng → tái cân bằng theo khu vực, ngành và chuỗi giá trị AI (sáng tạo → hạ tầng → ứng dụng).</li>
+        <li>Thu nhập (income) chiếm phần lớn hơn trong tổng lợi nhuận; 60/40 tiến hóa thành “60/40+” cộng tài sản thay thế.</li>
+        <li>Châu Âu nâng tầm: ngành nặng về “bên ứng dụng AI” (tài chính, viễn thông, y tế), kích thích tài khóa Đức, quốc phòng, hạ tầng, định giá chiết khấu lịch sử.</li>
+        <li>Nhật Bản: lợi nhuận kỳ vọng +15% nhưng dè yên yếu. Trái phiếu chất lượng cao vừa cho thu nhập vừa phòng thủ; tránh tín dụng yếu (CCC, neocloud).</li>
+        <li>Tài sản thay thế: hạ tầng (điện, lưới, data center), PE quy mô vừa, tín dụng tư nhân chuyên biệt.</li>
+      </ul></div>
+      <div class="box"><h4>Rủi ro</h4><ul>
+        <li>Tập trung AI ~50% chỉ số Mỹ/EM; hyperscaler dòng tiền tự do âm dần, phải vay ngoài đắt đỏ.</li>
+        <li>“Cạnh tranh vốn”: chính phủ + doanh nghiệp cùng vay lớn (Kho bạc Mỹ vay ròng &gt;2.000 tỷ USD).</li>
+        <li>Bầu cử Pháp 4–5/2027 và stress nợ công châu Âu; địa chính trị năng lượng.</li>
+      </ul></div>
+    </div>
+    <p class="quote">“Cách mạng công nghệ cuối cùng chuyển từ câu hỏi ai xây nó sang ai dùng nó tốt nhất.”</p>
+  </article>
+
+  <article class="panel" id="p-ms">
+    <span class="tag" style="background:var(--ms)">18/11/2026 · “Ôm rủi ro, ưu tiên chất lượng”</span>
+    <h3>Morgan Stanley — lạc quan nhất trong 4 nhà</h3>
+    <p>Kịch bản cơ sở “AI thúc đẩy, dầu thử thách”. GDP toàn cầu 2027 ~3,3%, Mỹ 2,5–2,75%, châu Âu ~1,25%, Trung Quốc ~4,5%. Lạm phát Mỹ đỉnh trong Q1/2027 rồi giảm chậm. Fed tăng 12/2026 và 3/2027 rồi giữ nguyên; cắt lãi suất chỉ từ 2028. Lợi suất 10 năm Mỹ cuối 2027 quanh 5%. USD mạnh hơn — quan điểm ngược đồng thuận.</p>
+    <div class="cols">
+      <div class="box"><h4>Định hướng</h4><ul>
+        <li>Overweight tối đa cổ phiếu toàn cầu (tài trợ bằng giảm tiền mặt và hàng hóa): cổ phiếu toàn cầu đã rẻ về ~15 lần lợi nhuận dự phóng — thấp nhất từ 2023 — trong khi EPS 2027 vẫn tăng &gt;10% ở Mỹ/Nhật/EM.</li>
+        <li>Overweight Mỹ, Nhật, châu Âu; Nhật Bản có tỷ suất sinh lời trên rủi ro tốt nhất. Mục tiêu S&amp;P 500 cuối 2027: <b>8.700 điểm</b>.</li>
+        <li>Điều kiện: chỉ chọn doanh nghiệp chất lượng — bảng cân đối mạnh, biên lợi nhuận bền, tạo tiền mặt tốt.</li>
+        <li>Capex hyperscaler 2027 ~1,7 nghìn tỷ USD; hạn chế data center sau bầu cử giữa kỳ chỉ làm chậm tiến độ, không dừng chu kỳ.</li>
+        <li>Trái phiếu: trung lập UST, cơ hội ở gilts/bunds; tín dụng IG Mỹ nâng từ underweight lên trung lập. Dầu Brent về ~75 USD cuối 2027.</li>
+      </ul></div>
+      <div class="box"><h4>Rủi ro</h4><ul>
+        <li>Chu kỳ đầu tư AI kết thúc đột ngột — cổ phiếu và tín dụng cùng bán tháo.</li>
+        <li>Dầu kiểm tra lại đỉnh 2026, buộc định giá lại Fed/ECB.</li>
+        <li>Lạm phát tăng tốc trở lại ngoài yếu tố dầu.</li>
+      </ul></div>
+    </div>
+  </article>
+
+  <article class="panel" id="p-gs">
+    <span class="tag" style="background:var(--gs)">02/12/2026 · “Up and Over — Vượt qua thanh xà”</span>
+    <h3>Goldman Sachs — thuận lợi, nhưng chu kỳ đã chín</h3>
+    <p>Tăng trưởng toàn cầu 2027 là 2,8% (“vững nhưng không đặc sắc”), rủi ro nghiêng xuống. Mỹ 2,4%, eurozone chỉ 0,9%, Trung Quốc 4,5%. Đầu tư AI toàn cầu tăng từ 1,1 lên 1,8 nghìn tỷ USD nhưng mức tăng thêm của capex AI/GDP đạt đỉnh đầu 2027 — điểm xoay của cả outlook. Lạm phát lõi PCE Mỹ giảm từ 3,2% xuống 2,4% cuối 2027. Fed tăng 12/2026 + 3/2027 rồi cắt từ 12/2027; lợi suất 10 năm về 4,6%; USD yếu đi ~3%; yên Nhật là tài sản trú ẩn được đánh giá cao.</p>
+    <div class="cols">
+      <div class="box"><h4>Định hướng</h4><ul>
+        <li>Tiền mặt và trái phiếu chính phủ chất lượng cao đã cho lợi nhuận thực dương → mọi khoản phân bổ rủi ro phải vượt “thanh xà” đó. Đa dạng hóa hơn, phòng hộ nhiều hơn, chọn lọc hơn.</li>
+        <li>Trong AI: <b>“sở hữu điểm nghẽn, cho vay theo hợp đồng”</b> — nắm khâu khan hiếm vật lý (điện, thiết bị lưới, mạng quang, lao động tay nghề) và doanh nghiệp đã chứng minh lợi nhuận thật từ AI, phần lớn ngoài ngành công nghệ (y tế, tiêu dùng, công nghiệp).</li>
+        <li>Cổ phiếu: overweight Mỹ + Nhật, thận trọng châu Âu; S&amp;P 500 mục tiêu 8.700 (+18% tổng lợi nhuận, EPS +11% — chậm mạnh từ ~30–36% của 2026).</li>
+        <li>Trái phiếu: tăng tỷ trọng, ưu tiên chính phủ ngắn hạn + tín dụng đầu tư ngắn hạn lấy carry; spread tín dụng dự báo nới rộng thêm vì nguồn cung tài trợ AI.</li>
+        <li>Cộng thêm: private secondaries, hạ tầng thiết yếu (nước, rác thải, quốc phòng, lưới điện), hedge fund kỹ năng/định lượng, hỗn hợp phòng hộ nhiều kịch bản (trái phiếu, yên, quyền chọn năng lượng).</li>
+      </ul></div>
+      <div class="box"><h4>Rủi ro</h4><ul>
+        <li>AI gây thất vọng / đỉnh capex sớm — kênh truyền dẫn nguy hiểm nhất là điều kiện tài chính.</li>
+        <li>Sốc năng lượng: Brent kịch bản xấu lên 132 USD nếu chiến tranh Iran leo thang.</li>
+        <li>Sốc tài khóa / biến động trái phiếu: Pháp chênh ~150bp trên Đức trước bầu cử xuân 2027.</li>
+      </ul></div>
+    </div>
+  </article>
+</section>
+
+<section id="dws">
+  <h2>DWS — 10 chủ đề đầu tư 2027</h2>
+  <p class="sub">CIO Special, Vincenzo Vedda, 11/2026. Nền vĩ mô: địa chính trị, AI và chính sách tiền tệ là ba động lực trung hạn; thế giới đa cực hơn, tăng trưởng dịch ra ngoài các nước công nghiệp truyền thống. Nguyên tắc chốt: đa dạng hóa rộng là phòng thủ hiệu quả nhất.</p>
+  <div class="themes">
+    <div class="theme"><div class="num">01</div><h3>Châu Âu và Mỹ — liên minh được nhắc lại giá trị</h3><p>“America First” có thể vô tình nhắc Mỹ về giá trị liên minh: hợp tác quốc phòng, chuỗi cung ứng, năng lượng, công nghệ xuyên Đại Tây Dương sâu hơn — đổi mới quan hệ thay vì kết thúc kỷ nguyên.</p></div>
+    <div class="theme"><div class="num">02</div><h3>Thị trường mới nổi vẫn là động cơ tăng trưởng</h3><p>EM chiếm 61% GDP toàn cầu (PPP), tăng 3,8% so với 1,7% của nước phát triển. Ấn Độ, Đông Nam Á (đa dạng hóa chuỗi cung ứng), Trung Quốc/Đài Loan/Singapore trong AI–chip là điểm sáng — chọn lọc theo quốc gia/ngành.</p></div>
+    <div class="theme"><div class="num">03</div><h3>Fed: chấm dứt tiền rẻ</h3><p>Lạm phát quay lại + thâm hụt + nhu cầu vốn AI/địa chính trị giữ chi phí vốn cao cấu trúc. Thị trường chuyển từ dẫn dắt bởi thanh khoản sang dẫn dắt bởi yếu tố cơ bản — chất lượng và kỷ luật vốn lên ngôi.</p></div>
+    <div class="theme"><div class="num">04</div><h3>Cải cách hưu trí Đức</h3><p>Tài khoản Altersvorsorgedepot được hỗ trợ từ 2027, lần đầu cho phép đầu tư không bảo đảm vốn (ETF, quỹ mở) — dòng tiền dài hạn vào thị trường vốn Đức/EU.</p></div>
+    <div class="theme"><div class="num">05</div><h3>“Châu Âu mới” tự đứng vững</h3><p>Cổ phiếu châu Âu đa dạng ngành hơn S&amp;P 500 (10 mã lớn nhất chiếm ~40% chỉ số Mỹ). Lợi nhuận kỳ vọng tăng hai chữ số 2026–2027 nhờ điện khí hóa, quốc phòng, hạ tầng.</p></div>
+    <div class="theme"><div class="num">06</div><h3>Từ ứng dụng AI đến lợi nhuận đầu tư</h3><p>AI chuyển từ chatbot sang AI agent; chu kỳ dịch từ hạ tầng sang lớp ứng dụng (cloud, phần mềm, an ninh mạng). Người thắng là doanh nghiệp biến AI thành doanh thu/dòng tiền thật — chỉ số bán dẫn đã giảm &gt;20% từ đỉnh tháng 6/2026.</p></div>
+    <div class="theme"><div class="num">07</div><h3>Danh mục bền vững trong thế giới AI</h3><p>Rủi ro lớn nhất có thể là đánh giá thấp quy mô/thời gian chuyển đổi năng suất của AI. Phòng hộ tốt nhất là đa dạng hóa theo động cơ kinh tế, không phải bán khống công nghệ.</p></div>
+    <div class="theme"><div class="num">08</div><h3>Bất động sản Mỹ trong chuyển đổi</h3><p>BĐS công nghiệp, bán lẻ hướng dịch vụ, nhà ở chất lượng cao đứng vững; văn phòng truyền thống ngoài phân khúc prime đối mặt thách thức cấu trúc.</p></div>
+    <div class="theme"><div class="num">09</div><h3>Nước — ràng buộc bị định giá thấp</h3><p>Nước thành ràng buộc cho thương mại, an ninh lương thực, sản xuất nhưng vẫn bị định giá thấp. Cơ hội ở xử lý/tái chế nước, khử mặn, tưới chính xác, hạ tầng nước; đồng thời là rủi ro cho ngành ngốn nước.</p></div>
+    <div class="theme"><div class="num">10</div><h3>Không gian vũ trụ — lớp hạ tầng tiếp theo</h3><p>Chi phí phóng giảm, vệ tinh mạnh hơn. Hưởng lợi: vận hành vệ tinh, viễn thông, quan sát Trái Đất/phân tích dữ liệu, quốc phòng — ưu tiên mô hình doanh thu định kỳ, chọn lọc kỹ.</p></div>
+  </div>
+</section>
+
+<section id="phan-tich">
+  <h2>Phân tích chéo — đồng thuận &amp; khác biệt</h2>
+  <p class="sub">Phần giá trị nhất của mùa outlook nằm ở chỗ 4 nhà <i>không</i> đồng ý với nhau.</p>
+  <div class="two">
+    <div class="card">
+      <h3>✓ Điểm đồng thuận (4/4 hoặc 3/4 nhà)</h3>
+      <ul>
+        <li><b>AI không chết, nhưng đổi người thắng:</b> từ chip/hạ tầng sang điểm nghẽn vật lý (điện, lưới, làm mát, mạng quang, an ninh mạng) và doanh nghiệp ứng dụng AI ra lợi nhuận — nhiều cái tên nằm ngoài ngành công nghệ. Luận điểm mạnh nhất của mùa outlook 2027.</li>
+        <li><b>Chất lượng và kỷ luật vốn:</b> lãi suất cao lâu + cạnh tranh vốn khiến bảng cân đối yếu bị phạt; doanh nghiệp tạo tiền mặt thật được thưởng.</li>
+        <li><b>Đa dạng hóa ra khỏi mega-cap Mỹ:</b> ngay cả Morgan Stanley lạc quan nhất cũng overweight cả Nhật/châu Âu.</li>
+        <li><b>Trái phiếu chất lượng cao quay lại vai trò phòng hộ</b> và cho thu nhập thực dương.</li>
+        <li><b>Rủi ro đuôi giống hệt nhau:</b> AI đứt chu kỳ, sốc năng lượng (Iran/dầu), thị trường trái phiếu kỷ luật chính phủ vay quá tay — Pháp là tâm điểm châu Âu.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>⚡ Điểm khác biệt đáng chú ý</h3>
+      <ul>
+        <li><b>Mức độ ôm rủi ro:</b> MS overweight tối đa cổ phiếu ↔ GS “nâng thanh xà”, phòng hộ nhiều lớp ↔ JPM ở giữa. Chủ yếu do đánh giá định giá khác nhau (MS: cổ phiếu toàn cầu đã rẻ về 15x; GS: phần bù cổ phiếu so với tiền mặt đã co dưới trung bình 2013–2021).</li>
+        <li><b>USD:</b> MS nói mạnh hơn (ngược đồng thuận), GS nói yếu đi ~3%. Biến số then chốt cho EM, vàng và hàng hóa — hai nhà lớn nhất đang đứng hai phía.</li>
+        <li><b>Châu Âu:</b> JPM + DWS nâng tầm (tài khóa Đức, quốc phòng, AI adopters, định giá rẻ) ↔ GS thận trọng (eurozone chỉ 0,9%, Pháp đình trệ, bầu cử 2027). MS ở giữa: overweight nhưng Nhật mới là lựa chọn số một.</li>
+        <li><b>Đường đi của Fed:</b> MS + GS cùng thấy tăng 12/2026 và 3/2027; JPM chỉ một lần. Đợt tăng 09–10/12/2026 vừa rồi khớp cả ba — điểm phân định là tháng 3/2027.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="linh-vuc">
+  <h2>Lĩnh vực tiềm năng 2027 — xếp theo mức đồng thuận</h2>
+  <p class="sub">Thứ hạng phản ánh số nhà cùng ủng hộ, không phải mức sinh lời kỳ vọng. Đọc kèm rủi ro ở từng dòng.</p>
+  <div class="rank">
+    <div class="rrow"><div class="rnum">1</div><div><h3>AI ứng dụng &amp; điểm nghẽn vật lý <span class="badge">4/4 nhà</span></h3><p>Điện năng, thiết bị lưới điện, làm mát data center, mạng quang, an ninh mạng, phần mềm/AI agent, doanh nghiệp ngoài tech kiếm tiền từ AI (y tế, công nghiệp, tiêu dùng). Đây là luận điểm đồng thuận tuyệt đối duy nhất.</p></div></div>
+    <div class="rrow"><div class="rnum">2</div><div><h3>Cổ phiếu Nhật Bản <span class="badge">3/4 nhà</span></h3><p>Tái lạm phát, capex tư nhân, cải cách quản trị thân thiện cổ đông; EPS tăng hai chữ số. Rủi ro: yên yếu / biến động BoJ.</p></div></div>
+    <div class="rrow"><div class="rnum">3</div><div><h3>Trái phiếu chất lượng cao chọn lọc <span class="badge">3/4 nhà</span></h3><p>UST ngắn hạn, gilts, bunds; tín dụng đầu tư ngắn hạn lấy carry. Tránh tín dụng yếu / neocloud.</p></div></div>
+    <div class="rrow"><div class="rnum">4</div><div><h3>Châu Âu chọn lọc <span class="badge">3/4 nhà</span></h3><p>Ngân hàng, quốc phòng, hạ tầng, điện khí hóa, AI adopters; hưởng kích thích tài khóa Đức và dòng tiền hưu trí mới. Ngoại lệ: Goldman Sachs thận trọng.</p></div></div>
+    <div class="rrow"><div class="rnum">5</div><div><h3>Hạ tầng &amp; tài sản thay thế <span class="badge">3/4 nhà</span></h3><p>Điện/lưới/data center, hạ tầng thiết yếu (nước, rác thải), PE quy mô vừa, tín dụng tư nhân có bảo đảm cứng, private secondaries.</p></div></div>
+    <div class="rrow"><div class="rnum">6</div><div><h3>Thị trường mới nổi chọn lọc <span class="badge">2–3/4 nhà</span></h3><p>Ấn Độ, Đông Nam Á (chuỗi cung ứng), chuỗi AI châu Á (Đài Loan, Hàn Quốc, Singapore); thu nhập cố định EM. Không mua đại trà.</p></div></div>
+    <div class="rrow"><div class="rnum">7</div><div><h3>Chủ đề dài hơi, chọn lọc kỹ <span class="badge">DWS + GS</span></h3><p>Nước (xử lý, khử mặn, hạ tầng), không gian vũ trụ (vệ tinh, dữ liệu quan sát Trái Đất), quốc phòng, BĐS công nghiệp / nhà ở chất lượng cao tại Mỹ.</p></div></div>
+  </div>
+
+  <div class="card risk" style="margin-top:14px">
+    <h3>Rủi ro chung cần nhớ trước khi xuống tiền</h3>
+    <ul>
+      <li><b>AI đứt chu kỳ</b> — rủi ro số 1 của cả 4 nhà: capex bị cắt kỳ vọng, cổ phiếu và tín dụng cùng bán tháo, truyền dẫn qua điều kiện tài chính.</li>
+      <li><b>Sốc năng lượng</b> — chiến tranh Iran leo thang có thể đẩy Brent lên 132 USD (kịch bản xấu của Goldman), buộc Fed/ECB định giá lại.</li>
+      <li><b>Thị trường trái phiếu “phạt” tài khóa</b> — lợi suất tăng vì thâm hụt/lạm phát (không phải vì tăng trưởng) sẽ ép định giá mọi tài sản; Pháp trước bầu cử 4–5/2027 là điểm nóng.</li>
+      <li><b>Cạnh tranh vốn</b> — chính phủ, hyperscaler và quốc phòng cùng vay lớn trong một thị trường: ai bảng cân đối yếu sẽ trả giá đắt nhất.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="viet-nam">
+  <h2>Việt Nam 2027 — tiềm năng nhìn từ các tổ chức theo dõi riêng</h2>
+  <p class="sub">Trả lời thẳng: cả 4 outlook toàn cầu ở trên <b>không nêu tên Việt Nam</b> — DWS chỉ nhắc Đông Nam Á trong nhóm EM chọn lọc (đa dạng hóa chuỗi cung ứng). Mở rộng quét toàn bộ danh sách 17 bản outlook trong ảnh mày gửi thì có thêm 2 nhà nêu tên Việt Nam trực tiếp — chi tiết ngay dưới đây. Phần còn lại của mục này tổng hợp riêng từ các tổ chức theo dõi Việt Nam (FTSE Russell, SSI, BSC, Vietcap, World Bank, ADB, Standard Chartered, IMF, VinaCapital). <b>Cập nhật 10/12/2026:</b> tin “đã chốt thuế quan 20%” chưa đúng — đàm phán ART mới hoàn tất, chưa ký và chưa công bố mức thuế cuối; tác động của đợt Fed tăng 0,25 điểm và nghiên cứu sâu cơ hội đầu tư theo ngành nằm ở cuối mục này.</p>
+
+  <div class="verdict">
+    <h3 style="font-family:'Noto Serif',serif;font-size:19px">Quét danh sách 17 bản outlook — ai nói về Việt Nam?</h3>
+    <p style="margin:6px 0 0;font-size:14px">Đã kiểm tra: JPMorgan AM, Morgan Stanley, UBS, Goldman Sachs, Barclays Private Bank, JPMorgan Private Bank, PGIM, DWS, HSBC Private Bank, Santander, Invesco, ING, Neuberger Berman, ABN AMRO, EFG, Columbia Threadneedle (và JPMorgan AM xuất hiện 2 lần trong danh sách). <b>Chỉ 2 nhà nêu tên Việt Nam trong bộ triển vọng 2027 của họ, đều ở bản outlook châu Á.</b> 14 nhà còn lại không nêu tên — chỉ nói EM/châu Á/Đông Nam Á chung, hoặc tập trung Mỹ–châu Âu–Nhật–Trung Quốc–Ấn Độ.</p>
+    <ul>
+      <li><b>Invesco — “2027 Investment Outlook: Asia Equities” (11/2026):</b> <i>“Vietnam and Malaysia markets continue to attract investment in electronics, semiconductors and electrical equipment and machinery”</i> — Việt Nam và Malaysia tiếp tục thu hút đầu tư vào điện tử, bán dẫn, thiết bị điện và máy móc, trong luận điểm Đông Nam Á ngày càng quan trọng trong mạng lưới sản xuất khu vực. <a href="https://www.invesco.com/apac/en/institutional/insights/equity/asia-equities-outlook.html" target="_blank" rel="noopener">Nguồn: Invesco</a></li>
+      <li><b>ING — “Asia Outlook 2027: Growth broadens, capital gets selective” (16/11/2026):</b> nêu tên Việt Nam 3 lần trong bối cảnh thuế quan/chuỗi cung ứng: Việt Nam và Thái Lan có thể bị soi kỹ hơn sau khi giành thị phần lớn tại Mỹ, nhưng chênh lệch thuế với Trung Quốc vẫn đủ lớn để doanh nghiệp giữ chuỗi cung ứng đa dạng hóa; thặng dư thương mại châu Á ngoài Trung Quốc với Mỹ gần gấp đôi từ cuối 2021 chủ yếu nhờ Đài Loan, Việt Nam, Thái Lan. <a href="https://think.ing.com/downloads/pdf/article/asia-outlook-2027-draft" target="_blank" rel="noopener">Nguồn: ING Think (PDF)</a></li>
+      <li><b>Đáng chú ý — ABN AMRO không có Việt Nam:</b> nhà này liệt kê nước hưởng lợi xuất khẩu phần cứng AI gồm Đài Loan, Hàn Quốc, Malaysia, Mexico, Hà Lan — không có Việt Nam dù là nước xuất khẩu điện tử lớn.</li>
+    </ul>
+    <h4 style="margin:16px 0 6px;font-size:14px">Hai phát hiện liên quan, ngoài các bản outlook toàn cầu trong danh sách</h4>
+    <ul>
+      <li><b>UBS Asia-Pacific Outlook 2027</b> có mục riêng về Việt Nam — <i>theo tóm tắt bên thứ ba Macrostream, chưa đối chiếu PDF gốc UBS</i>: GDP +9,5% năm 2026 và +8,2% năm 2027, CPI 3,9%, lãi suất tái cấp vốn 4,50%, USD/VND 26.729; FDI và đầu tư hạ tầng kỷ lục nhưng thanh khoản thắt chặt, lãi suất trong nước cao.</li>
+      <li><b>JPMorgan — nghiên cứu cổ phiếu ASEAN (26/11/2026)</b> nâng Việt Nam từ neutral lên <b>overweight</b> cho 2027, cùng Singapore là hai thị trường ASEAN được ưa thích: định giá đã phản ánh lãi suất cao/lạm phát/vốn ngoại rút, chu kỳ lãi suất trong nước chuyển sang nới lỏng, đầu tư hạ tầng công và cải cách “Đổi Mới 2.0” nâng đỡ lợi nhuận; cảnh báo nửa đầu 2027 biến động. Nguồn: Business Times.</li>
+    </ul>
+    <p style="margin:10px 0 0;font-size:13px;color:var(--muted)">Giới hạn kiểm tra: một số PDF đầy đủ (Barclays Private Bank, JPMorgan Private Bank, HSBC Private Bank, Santander Private Banking) không truy cập trực tiếp được — kết luận dựa trên trang chính thức + tóm tắt công khai; tìm từ khóa trên văn bản trích xuất có thể bỏ sót chữ trong hình/biểu đồ.</p>
+  </div>
+
+  <div class="kpis">
+    <div class="kpi"><div class="n">≥10%</div><div class="l">Mục tiêu tăng trưởng GDP 2027 của Quốc hội (Nghị quyết 47/2026/QH16); 9 tháng 2026 thực tế +9,01%</div></div>
+    <div class="kpi"><div class="n">21/09/2026</div><div class="l">FTSE Russell nâng Việt Nam lên Thị trường mới nổi thứ cấp — 3 đợt vốn thụ động còn lại rơi vào 2027</div></div>
+    <div class="kpi"><div class="n">58,11 tỷ USD</div><div class="l">FDI đăng ký 11 tháng 2026 (+72,5%); giải ngân 26,8 tỷ USD, cao nhất 5 năm</div></div>
+    <div class="kpi"><div class="n">8,3–9,5 lần</div><div class="l">P/E dự phóng 2027 (loại nhóm Vingroup) — vùng đáy lịch sử, rẻ hơn Indonesia/Thái Lan/Malaysia</div></div>
+  </div>
+
+  <div class="verdict">
+    <h3 style="font-family:'Noto Serif',serif;font-size:19px">Nâng hạng thị trường — câu chuyện dòng vốn của 2027</h3>
+    <ul>
+      <li><b>FTSE Russell:</b> Việt Nam vào chỉ số theo 4 đợt — 09/2026 (10%) → 22/03/2027 (30%) → 21/06/2027 (65%) → 20/09/2027 (100%). Vốn thụ động ước tính 1,5–3 tỷ USD (SSI ~2,5 tỷ USD); FTSE đã thêm 27 cổ phiếu Việt Nam vào Global All Cap kỳ review 09/2026.</li>
+      <li><b>MSCI chưa theo:</b> Việt Nam chưa vào watchlist nâng hạng (review 2026); 8/18 tiêu chí còn “cần cải thiện” — giới hạn sở hữu nước ngoài, room ngoại kẹt, chưa có thị trường VND offshore; trung tâm thanh toán bù trừ (CCP) mục tiêu Q1/2027. SSI ước tính nếu MSCI nâng hạng, vốn thụ động ~9 tỷ USD.</li>
+    </ul>
+  </div>
+
+  <h3 style="margin-top:22px">Dự báo vĩ mô 2027 — khoảng dự báo rất rộng: 7,5–11%</h3>
+  <div class="tblwrap" style="margin-top:10px">
+  <table>
+    <thead><tr><th>Tổ chức</th><th>GDP 2027</th><th>Lạm phát 2027</th></tr></thead>
+    <tbody>
+      <tr><td>Mục tiêu Quốc hội</td><td data-l="GDP 2027">≥10%</td><td data-l="Lạm phát 2027">CPI ~4,5%</td></tr>
+      <tr><td>Standard Chartered (30/10/2026)</td><td data-l="GDP 2027">11%</td><td data-l="Lạm phát 2027">3,9%</td></tr>
+      <tr><td>SSI Research (12/10/2026)</td><td data-l="GDP 2027">9–9,5%</td><td data-l="Lạm phát 2027">—</td></tr>
+      <tr><td>World Bank (12/2026)</td><td data-l="GDP 2027">8,6%</td><td data-l="Lạm phát 2027">~5,5%</td></tr>
+      <tr><td>OECD</td><td data-l="GDP 2027">8,3%</td><td data-l="Lạm phát 2027">—</td></tr>
+      <tr><td>ADB (09/12/2026)</td><td data-l="GDP 2027">8,2%</td><td data-l="Lạm phát 2027">—</td></tr>
+      <tr><td>VinaCapital (10/2026)</td><td data-l="GDP 2027">8–10%</td><td data-l="Lạm phát 2027">—</td></tr>
+      <tr><td>IMF (10/2026)</td><td data-l="GDP 2027">7,5%</td><td data-l="Lạm phát 2027">—</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="sub" style="margin-top:10px">Khoảng dự báo rộng phản ánh bất định thuế quan Mỹ và sức bền của xuất khẩu AI; các tổ chức đã nâng dự báo liên tục trong 2026 để đuổi theo thực tế tăng trưởng ~9%.</p>
+
+  <div class="two">
+    <div class="card">
+      <h3>Động lực tăng trưởng</h3>
+      <ul>
+        <li><b>FDI:</b> 11 tháng 2026 đăng ký 58,11 tỷ USD (+72,5%), giải ngân 26,8 tỷ USD (+13,6%, cao nhất 5 năm); chế biến chế tạo dẫn đầu.</li>
+        <li><b>Xuất khẩu:</b> 11 tháng đạt 564,68 tỷ USD (+31%), máy tính/điện tử +71% (10 tháng) nhờ chuỗi cung ứng AI — nhưng nhập khẩu tăng nhanh hơn (+39,5%) nên cán cân chuyển sang nhập siêu 7,81 tỷ USD; khu vực FDI chiếm 81,6% xuất khẩu.</li>
+        <li><b>Đầu tư công:</b> kế hoạch 2026–2030 ~314 tỷ USD (đường sắt cao tốc, metro, sân bay); nhu cầu huy động đầu tư cả giai đoạn ước ~1.500 tỷ USD.</li>
+        <li><b>Tiêu dùng/du lịch:</b> bán lẻ +~13–14%; khách quốc tế 21,55 triệu lượt (+12,6%) trong 11 tháng 2026. Việt Nam đã vào nhóm thu nhập trung bình cao (GNI/người ~4.970 USD).</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Chứng khoán: định giá đáy, vốn ngoại bán ròng kỷ lục</h3>
+      <ul>
+        <li>VN-Index 30/10/2026 ở 1.741,62 điểm — thấp hơn ~10% đỉnh lịch sử 1.909 (07/05/2026). Lợi nhuận doanh nghiệp 2027 kỳ vọng +10–17% (SSI/BSC/Vietcap).</li>
+        <li>Mục tiêu VN-Index cuối 2027: SSI 1.940, BSC 1.915, Vietcap 2.280.</li>
+        <li>Ngành được ưa thích: ngân hàng (lợi nhuận +16,5–17%), vật liệu xây dựng (hưởng đầu tư công), bán lẻ/tiêu dùng, BĐS khu công nghiệp, công nghệ chọn lọc.</li>
+        <li>Nghịch lý: khối ngoại bán ròng kỷ lục ~5,2–5,34 tỷ USD trong 2026 bất chấp nâng hạng FTSE; sở hữu ngoại còn ~11–12% vốn hóa HOSE. Kỳ vọng đảo chiều nhờ 3 đợt vốn FTSE còn lại trong 2027 và khả năng vào watchlist MSCI — chủ yếu nửa sau năm.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card risk" style="margin-top:12px">
+    <h3>Rủi ro riêng của Việt Nam</h3>
+    <ul>
+      <li><b>Thuế quan Mỹ:</b> đàm phán ART đã hoàn tất (tuyên bố 09/12/2026) nhưng chưa ký, chưa công bố mức thuế cuối — phân tích riêng ngay dưới đây. Đề xuất USTR vẫn mở kịch bản tối đa 35%; quyết định chậm nhất 11/03/2027. Mô phỏng GTAP (Bộ Tài chính): kịch bản 35% làm GDP 2027 thấp hơn 1,19 điểm % so với không thuế mới, kịch bản 20% thiệt hại còn 0,66 điểm %.</li>
+      <li><b>Tỷ giá/lãi suất cao:</b> Fed còn tăng, USD mạnh → áp lực lên VND, nhập siêu quay lại; lãi suất VND kỳ vọng neo cao đến giữa 2027.</li>
+      <li><b>Liên thông ngân hàng – trái phiếu – bất động sản:</b> nợ xấu ngân hàng niêm yết Q3/2026 ~340.800 tỷ (+26,9%); trái phiếu BĐS đáo hạn 2027 ~156.000 tỷ.</li>
+      <li><b>Lạm phát quay lại:</b> CPI tháng 10/2026 lên 5,1%; World Bank dự báo bình quân 2027 là 5,5% — trên mục tiêu 4,5%.</li>
+      <li><b>Chất lượng tăng trưởng:</b> xuất khẩu FDI tăng gấp ~4 lần doanh nghiệp trong nước; thành quả 2026 tập trung ở BĐS/xây dựng — phân hóa chữ K.</li>
+    </ul>
+  </div>
+
+  <h3 style="margin-top:26px">Thuế quan Mỹ — CHƯA chốt chính thức 20% <span class="badge">Cập nhật 10/12/2026</span></h3>
+  <div class="verdict">
+    <ul style="margin-top:0">
+      <li><b>Cái đã xảy ra:</b> sáng 09/12/2026 tại Diễn đàn Doanh nghiệp Việt Nam, Thủ tướng Lê Minh Hưng tuyên bố Việt Nam–Mỹ đã <b>hoàn tất đàm phán</b> Hiệp định Thương mại đối ứng (ART), hai bên đang chuẩn bị công bố kết quả. Chưa có văn bản ký kết, chưa công bố mức thuế cuối cùng, danh mục ưu đãi hay ngày hiệu lực; phía Mỹ chưa xác nhận tương ứng. Tin “chốt 20%” là diễn giải quá tay từ tuyên bố này.</li>
+      <li><b>Con số 20% đến từ đâu:</b> khuôn khổ thỏa thuận 10/2025 (Mỹ duy trì thuế đối ứng 20%, một số mặt hàng 0%) và đề xuất USTR ngày 25/11/2026 — thuế bổ sung tối đa 35%, nhưng xét mức 20% nếu ART đáp ứng kết luận điều tra dư thừa công suất. Cả hai đều chưa phải biểu thuế cuối cùng. Kỳ vọng thị trường: ký/công bố quanh chuyến thăm Mỹ dự G20 ngày 14–15/12/2026 — <i>chưa phải lịch xác nhận</i>.</li>
+      <li><b>Đang áp dụng thực tế:</b> thuế Mục 301 bổ sung 12,5% từ 24/07/2026 (vụ lao động cưỡng bức) — khoảng 37% kim ngạch xuất khẩu sang Mỹ chịu mức này; điện tử/bán dẫn, điện thoại, laptop, cà phê phần lớn được miễn. Thuế đối ứng kiểu cũ bị treo từ 02/2026 sau khi Tòa Tối cao Mỹ bác cơ sở IEEPA; mức 35% đề xuất là <i>sau khi trừ</i> thuế Mục 301 hiện hành — không cộng dồn máy móc.</li>
+      <li><b>Lộ trình còn lại:</b> nhận ý kiến văn bản đến 05/01/2027, điều trần từ 25/01/2027, quyết định USTR chậm nhất 11/03/2027. Ước lượng xác suất: VBSE cho 55–65% khả năng ký ART đạt mức thấp; AAS ước kịch bản 20% là 55%, kịch bản 35% là 35%, phần đuôi 10%.</li>
+      <li><b>Tác động theo mô phỏng GTAP</b> (Viện Chiến lược &amp; Chính sách KT-TC, Bộ Tài chính): kịch bản 35% làm GDP 2027 thấp hơn 1,19 điểm % so với không thuế mới; kịch bản 20% thiệt hại còn 0,66 điểm %. Ngành đau nhất ở kịch bản 35%: dệt may (Mỹ ~39% kim ngạch), thủy sản (tổng thuế tôm có thể 44–49%), gỗ; điện tử được bảo vệ nhờ miễn trừ. Điểm đau nhất là chênh lệch thuế so với đối thủ ASEAN (đề xuất 18%): tới 17 điểm % ở kịch bản 35%, chỉ ~2 điểm % ở kịch bản 20%.</li>
+    </ul>
+  </div>
+
+  <h3 style="margin-top:26px">Fed tăng 0,25 điểm — ảnh hưởng tới Việt Nam thế nào?</h3>
+  <div class="two">
+    <div class="card">
+      <h3>Phản ứng tức thì: không sốc</h3>
+      <ul>
+        <li>Đợt tăng 09–10/12/2026 đưa lãi suất liên bang lên 4,00–4,25% — đã được định giá trước. DXY giảm nhẹ sau quyết định; tỷ giá trung tâm 25.692, giá bán USD tại ngân hàng lùi về 26.140–26.180.</li>
+        <li>Biến số thật không phải đợt tăng này mà là <b>lộ trình 2027</b>: dot plot nhích thêm +0,5 điểm; Morgan Stanley và Goldman Sachs cùng dự báo Fed tăng tiếp vào tháng 3/2027.</li>
+      </ul>
+      <h3 style="margin-top:14px">Tỷ giá: áp lực có, đệm còn nhưng mỏng dần</h3>
+      <ul>
+        <li>Chênh lệch lãi suất VND–USD vẫn dương ~+0,5 điểm % (09/2026) — đệm giữ dòng tiền; nhưng mỗi lần Fed tăng mà NHNN đứng yên, đệm mỏng đi một lớp.</li>
+        <li>Ràng buộc cứng: dự trữ ngoại hối ~82,65 tỷ USD (08/2026), chỉ ~1,78 tháng nhập khẩu; nhập siêu quay lại (~19 tỷ USD trong 9 tháng). NHNN từ 11/11/2026 chuyển sang mua USD định kỳ giá 25.500 để bồi đắp dự trữ.</li>
+        <li>Dự báo USD/VND 2027: BIDV ước tăng 1–2% trong năm; MUFG thấy đỉnh ~26.500 vào quý II rồi về ~26.000 cuối năm. Không tổ chức nào dự báo mất giá sốc — rủi ro nằm ở biến động nửa đầu năm.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Lãi suất trong nước: đã cao sẵn, khó hạ trước giữa năm</h3>
+      <ul>
+        <li>Lãi suất tái cấp vốn 4,50% — dự báo giữ nguyên trong 2027. Nhưng mặt bằng thực tế căng hơn nhiều: liên ngân hàng 3 tháng có lúc 8,5%, huy động 12 tháng ở ngân hàng lớn đã tăng 248 điểm cơ bản từ đầu năm, vay mua nhà 9–10,7%.</li>
+        <li>NHNN khó tăng thêm, cũng khó giảm trong nửa đầu 2027; đồng thuận là lãi suất hạ nhiệt từ giữa/quý III/2027. Chi phí vốn cao là “trọng lực” chính đè doanh nghiệp và bất động sản.</li>
+      </ul>
+      <h3 style="margin-top:14px">Dòng vốn ngoại &amp; kịch bản tháng 3/2027</h3>
+      <ul>
+        <li>Khối ngoại bán ròng kỷ lục ~5,1–5,2 tỷ USD đến hết 11/2026 gắn trực tiếp với Fed/USD và tiền dịch sang cổ phiếu AI Mỹ. Vốn thụ động FTSE 2027 ước ~2–2,7 tỷ USD chỉ bù được một phần; đảo chiều rõ hơn kỳ vọng ở nửa cuối 2027.</li>
+        <li>Nếu Fed tăng thêm tháng 3/2027, áp lực dồn đúng giai đoạn nhạy cảm nhất: sau Tết, tín dụng và đầu tư công tăng tốc, đợt vốn FTSE đầu tiên (22/03) — tỷ giá biến động mạnh hơn, NHNN giữ lãi suất cao, khối ngoại khó đảo chiều trong nửa đầu năm.</li>
+        <li>Áp lực chỉ đảo chiều thật từ cuối 2027: Goldman dự báo Fed cắt từ 12/2027, Morgan Stanley thấy cắt từ 2028.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 style="margin-top:26px">Cơ hội đầu tư tại Việt Nam 2027 — nghiên cứu sâu theo ngành</h3>
+  <p class="sub" style="margin-bottom:10px">Luận điểm chung của SSI/BSC/SHS/Vietcap/Dragon Capital/JPMorgan ASEAN: phần thị trường ngoài Vingroup đang chiết khấu sâu (P/E dự phóng 2027 loại VIC 8,3–9,5 lần) trong khi lợi nhuận tăng hai chữ số (+10–17%). Mục tiêu VN-Index cuối 2027: SSI 1.940, BSC 1.915, SHS 1.900, Vietcap 2.280. Xúc tác tái định giá: chi phí vốn tạo đỉnh rồi giảm, FTSE giải ngân trong 2027, CCP vận hành mở đường vào MSCI Watchlist, thuế quan chốt gần 20%, kết quả kinh doanh xác nhận.</p>
+  <p class="sub" style="margin-bottom:12px"><b>Lịch xúc tác:</b> Q1 — gỡ bất định (quyết định thuế quan 03/2027, đợt FTSE 22/03) · Q2 — FTSE 21/06 + MSCI review · Q3 — cửa sổ tái định giá kỳ vọng nhất (FTSE 20/09 + lãi suất hạ nhiệt) · Q4 — vốn chủ động và làn sóng IPO.</p>
+  <div class="tblwrap">
+  <table>
+    <thead><tr><th>Nhóm ngành</th><th>Luận điểm &amp; con số 2027</th><th>Mã được nhắc / lưu ý</th></tr></thead>
+    <tbody>
+      <tr><td>Ngân hàng</td><td data-l="Luận điểm">Trục lợi nhuận của thị trường, phân hóa mạnh: tín dụng +15–17%, lợi nhuận ngành +10–20%, P/B 1,0–1,4 lần, ROE ~18%.</td><td data-l="Mã / lưu ý">VCB, MBB, TCB, CTG; ACB phòng thủ. Rủi ro: tín dụng vượt huy động ~2,5 triệu tỷ, nợ xấu 2,11% + nợ nhóm 2 là 1,58%, pha loãng từ tăng vốn ~144.000 tỷ.</td></tr>
+      <tr><td>Vật liệu xây dựng / thép</td><td data-l="Luận điểm">Luận điểm rõ nhất: 2027 là cao điểm thi công đầu tư công — nhu cầu thép xây dựng +~10%, xi măng +8–10%; lợi nhuận xây dựng + vật liệu +22% (BSC).</td><td data-l="Mã / lưu ý">HPG lợi nhuận +17–23%, HT1 +12,3%.</td></tr>
+      <tr><td>BĐS khu công nghiệp</td><td data-l="Luận điểm">Sản lượng thuê phục hồi ~1.000 ha (+18,6%), giá thuê đi ngang; P/B 1,3 lần, dưới trung bình 5 năm.</td><td data-l="Mã / lưu ý">VGC, IDC, PHR, GVR.</td></tr>
+      <tr><td>Bán lẻ / tiêu dùng</td><td data-l="Luận điểm">Chọn cổ phiếu hơn là chọn ngành; lợi nhuận các mã đầu ngành +12–32% tùy mã.</td><td data-l="Mã / lưu ý">MWG, FRT, MSN.</td></tr>
+      <tr><td>Công nghệ</td><td data-l="Luận điểm">FPT lợi nhuận +11–12%, P/E ~8,5 lần so với trung bình 5 năm 19–20 lần.</td><td data-l="Mã / lưu ý">Rủi ro: AI làm chậm mô hình dịch vụ truyền thống.</td></tr>
+      <tr><td>Điện</td><td data-l="Luận điểm">Nhiệt điện chọn lọc hưởng lợi khi El Niño làm giảm thủy điện; tổng ngành BSC dự báo −37,3% từ nền cao — không mua cả ngành.</td><td data-l="Mã / lưu ý">NT2, POW.</td></tr>
+      <tr><td>BĐS nhà ở</td><td data-l="Luận điểm">Bán trước phục hồi chọn lọc ở nửa cuối 2027 (Maybank), lợi nhuận đi sau doanh số. Luật sửa đổi hiệu lực 01/7/2027 và bảng giá đất mới 01/01/2028 tháo gỡ phía nguồn cung hơn là cầu.</td><td data-l="Mã / lưu ý">VHM, KDH, NLG. Rủi ro: lãi vay mua nhà ~10,9% và trái phiếu BĐS đáo hạn ~156.000 tỷ trong 2027.</td></tr>
+      <tr><td>Dầu khí</td><td data-l="Luận điểm">Rời đỉnh chu kỳ: lợi nhuận sản xuất −51,7% theo BSC (chủ yếu BSR); mảng dịch vụ có backlog đi ngược chiều.</td><td data-l="Mã / lưu ý">PVS, PVD hưởng backlog dịch vụ.</td></tr>
+      <tr><td>Xuất khẩu — theo kịch bản thuế</td><td data-l="Luận điểm">Mức nhạy cảm với kết quả thuế quan Mỹ khác hẳn nhau theo ngành — đây là biến số phân hóa lớn nhất của 2027.</td><td data-l="Mã / lưu ý">Dệt may nhạy cảm nhất; gỗ rủi ro lớn; thủy sản trung bình–cao; điện tử được bảo vệ nhờ miễn trừ.</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <div class="two" style="margin-top:12px">
+    <div class="card">
+      <h3>Cơ hội ngoài thị trường niêm yết</h3>
+      <ul>
+        <li><b>Trái phiếu doanh nghiệp:</b> coupon phát hành mới ~9,5%; riêng BĐS 12,5–13% — đó là giá của rủi ro tái cấp vốn, không phải “lãi cao an toàn”. Tường đáo hạn 2027 ước 219.000–276.000 tỷ.</li>
+        <li><b>IPO:</b> 2027 là năm “đường ống” — Long Châu, Highlands, MoMo, BW Industrial… được nhắc tên nhưng <i>chưa phải lịch chính thức</i>.</li>
+        <li><b>BĐS thực:</b> chu kỳ nguồn cung mới; thanh khoản tập trung ở sản phẩm ở thực, giá dưới 100 triệu/m², pháp lý rõ.</li>
+        <li><b>FDI / chuỗi cung ứng:</b> bán dẫn chạm mốc 2027 — Samsung kiểm thử chip, Viettel chạy bán dẫn thử nghiệm.</li>
+      </ul>
+    </div>
+    <div class="card risk">
+      <h3>Điều kiện vô hiệu của luận điểm</h3>
+      <ul>
+        <li>Lãi suất cao kéo dài hơn dự kiến (lạm phát ~5,5% cộng Fed tăng thêm) — chi phí vốn không tạo đỉnh thì tái định giá không xảy ra.</li>
+        <li>VND mất giá nhanh; nợ xấu chuyển xấu nhanh hơn tốc độ trích lập.</li>
+        <li>Thuế quan chốt ở 35% thay vì ~20%.</li>
+        <li>Thanh khoản mỏng cộng dư nợ margin kỷ lục 451.400 tỷ — rủi ro giải chấp dây chuyền khi có cú sốc.</li>
+        <li>Lưu ý nền: kịch bản cơ sở của hầu hết tổ chức đều giả định các rủi ro trên <i>không xấu đi thêm</i> — cần theo dõi hàng tháng, không phải mua rồi quên.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="callout">
+    <h3>Kết luận cho Việt Nam</h3>
+    <p>Câu chuyện mạnh hiếm có trong nhóm EM: tăng trưởng ~9%, mục tiêu ≥10%, đã nâng hạng FTSE với 3 đợt vốn thụ động trong 2027, FDI bùng nổ, xuất khẩu AI tăng vọt — nhưng định giá chứng khoán ở đáy lịch sử vì khối ngoại bán ròng kỷ lục. Biến số quyết định 2027 là “giá của tăng trưởng”: thuế quan chốt 20% hay 35%, lạm phát có vượt 5% và lãi suất có hạ từ giữa năm không, vốn FTSE/MSCI có đủ đảo chiều bán ròng không.</p>
+    <p style="margin-bottom:0">Về tỷ giá 2027: đã có dự báo cụ thể từ BIDV (USD/VND tăng 1–2% trong năm) và MUFG (đỉnh ~26.500 quý II, về ~26.000 cuối năm) — chi tiết ở mục Fed ở trên. Con số 26.729 trong tóm tắt Macrostream về UBS Asia-Pacific Outlook 2027 vẫn chưa đối chiếu PDF gốc UBS nên không dùng làm dự báo chính thức ở đây.</p>
+  </div>
+</section>
+
+<section id="ham-y">
+  <h2>Hàm ý thực hành</h2>
+  <div class="callout">
+    <h3>Đọc outlook này thế nào cho đúng?</h3>
+    <p>Cả 4 nhà đều viết outlook trước / song song quyết định FOMC 09–10/12/2026 — đường lãi suất “cao lâu hơn, còn tăng thêm” là bối cảnh nền của 2027, không phải tiền rẻ quay lại. Với vàng và Nasdaq: không nhà nào trong 4 nguồn này đặt vàng làm chủ đề chính (Morgan Stanley còn giảm hàng hóa để tài trợ cổ phiếu; Goldman giữ năng lượng làm phòng hộ chứ không phải vị thế chính) — trong khi rủi ro họ sợ nhất (AI đứt chu kỳ, dầu sốc) lại chính là các kịch bản làm biến động Nasdaq/gold bùng nổ.</p>
+    <p style="margin-bottom:0">Kịch bản cơ sở của Phố Wall là “êm”, nhưng chính họ cũng thừa nhận đuôi rủi ro dày hơn bình thường — hợp với kỷ luật đứng ngoài quanh tin và không giữ vị thế qua sự kiện lớn. <i>(Góc nhìn nghiên cứu, không phải khuyến nghị giao dịch.)</i></p>
+  </div>
+</section>
+
+<section id="nguon">
+  <h2>Nguồn &amp; giới hạn</h2>
+  <ul class="sources">
+    <li><b>JPMorgan AM:</b> <a href="https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/investment-outlook/" target="_blank" rel="noopener">Investment Outlook</a> (06/11/2026) + <a href="https://cdn.jpmorganfunds.com/content/dam/jpm-am-aem/global/en/insights/market-insights/investment-outlook-2027.pdf" target="_blank" rel="noopener">bản toàn cầu PDF</a> và bản châu Á “A year to stay BID”. Quan điểm USD/vàng chi tiết không trích xuất được.</li>
+    <li><b>Morgan Stanley:</b> <a href="https://www.morganstanley.com/insights/articles/stock-market-investment-outlook-2027" target="_blank" rel="noopener">Stock Market Investment Outlook 2027</a> (18/11/2026) + podcast Thoughts on the Market 16–17/11 và 04/12/2026. Không có bản Wealth Management/GIC công khai; mục tiêu vàng cụ thể không kiểm chứng được từ nguồn chính thức nên không đưa vào.</li>
+    <li><b>Goldman Sachs:</b> <a href="https://am.gs.com/en-us/advisors/insights/article/investment-outlook" target="_blank" rel="noopener">GSAM Investment Outlook</a> (02/12/2026); Research “2027 Global Market Outlook — Growing Pains” và Macro Outlook 2027 qua bản tóm tắt công khai + podcast chính thức (báo cáo Research đầy đủ không công khai).</li>
+    <li><b>DWS:</b> <a href="https://www.deutsche-am.com/en-us/insights/cio-view/macro/10-themes-for-the-year-ahead/" target="_blank" rel="noopener">CIO Special — 10 Themes for the Year Ahead</a>, đối chiếu <a href="https://www.familywealthreport.com/article.php/German-Asset-Manager-Outlines-10-Investment-Themes-For-2027" target="_blank" rel="noopener">Family Wealth Report 06/11/2026</a>. PDF đầy đủ chưa mở trực tiếp được nên chi tiết định lượng từng chủ đề còn hạn chế. Giả định “QWS = DWS” cần người dùng xác nhận.</li>
+    <li><b>Quét danh sách 17 bản outlook (ảnh người dùng gửi 10/12/2026):</b> <a href="https://www.invesco.com/apac/en/institutional/insights/equity/asia-equities-outlook.html" target="_blank" rel="noopener">Invesco — 2027 Investment Outlook: Asia Equities</a> (11/2026) và <a href="https://think.ing.com/downloads/pdf/article/asia-outlook-2027-draft" target="_blank" rel="noopener">ING — Asia Outlook 2027</a> (16/11/2026) là 2 nhà nêu tên Việt Nam trực tiếp. UBS Asia-Pacific Outlook 2027 (mục Việt Nam) qua tóm tắt Macrostream — chưa đối chiếu PDF gốc UBS. JPMorgan ASEAN equity research 26/11/2026 (nâng Việt Nam lên overweight) qua Business Times. Một số PDF đầy đủ trong danh sách không truy cập trực tiếp được, kết luận dựa trên trang chính thức + tóm tắt công khai.</li>
+    <li><b>Phần Việt Nam:</b> FTSE Russell/VIR (nâng hạng và lịch vào chỉ số), VinaCapital Insights 04/2026, SSI Research 12/10/2026, BSC, Vietcap, World Bank cập nhật 12/2026, ADB ADO 12/2026, Standard Chartered 30/10/2026, IMF WEO 10/2026, số liệu FDI/xuất nhập khẩu 11 tháng 2026 (Bộ Tài chính/Cục Thống kê qua báo chí), CafeF dòng vốn ngoại 09/12/2026, USTR Section 301 qua VietnamNet 11/2026. Dự báo tỷ giá VND/USD 2027 cụ thể không tìm thấy trong nguồn công khai đã đọc — ngoại trừ con số 26.729 trong tóm tắt Macrostream về UBS nêu ở trên, chưa đối chiếu bản gốc.</li>
+    <li><b>Cập nhật Việt Nam 10/12/2026 (thuế quan, Fed, cơ hội sâu):</b> tuyên bố của Thủ tướng tại Diễn đàn Doanh nghiệp Việt Nam 09/12/2026 (hoàn tất đàm phán ART, chưa ký); đề xuất USTR 25/11/2026 và lộ trình quyết định đến 11/03/2027; mô phỏng GTAP của Viện Chiến lược &amp; Chính sách KT-TC (Bộ Tài chính); ước lượng xác suất VBSE và AAS; dự báo tỷ giá/lãi suất của BIDV và MUFG; phân tích ngành của SSI, BSC, SHS, Vietcap, Dragon Capital, Maybank và JPMorgan ASEAN. Các mã cổ phiếu nêu trong bảng ngành là mã các tổ chức này nhắc tới trong phân tích của họ, không phải khuyến nghị của báo cáo này.</li>
+    <li>Các con số dự báo (GDP, EPS, mục tiêu chỉ số, capex) là kỳ vọng của từng tổ chức tại thời điểm xuất bản (11–12/2026), không phải dự báo độc lập của báo cáo này. Outlook của các hãng quản lý tài sản có thiên hướng khuyến khích đầu tư — đọc kèm phần rủi ro của chính họ.</li>
+  </ul>
+</section>
+
+<footer>Tổng hợp ngày 10/12/2026 · Tài liệu phục vụ nghiên cứu cá nhân, không phải tư vấn đầu tư. Mọi quyết định đầu tư cần tự thẩm định và cân nhắc khẩu vị rủi ro riêng.</footer>
+</div>
+<script>
+document.querySelectorAll('.tabs button').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('.tabs button').forEach(function(x){x.setAttribute('aria-selected','false')});
+    document.querySelectorAll('.panel').forEach(function(x){x.classList.remove('on')});
+    b.setAttribute('aria-selected','true');
+    document.getElementById(b.dataset.p).classList.add('on');
+  });
+});
+</script>
+</body>
+</html>
